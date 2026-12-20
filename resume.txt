@@ -1,37 +1,64 @@
-My Journey as a Data-Driven Analytics Leader
+ANMOL GUPTA
+PRODUCT ANALYTICS, DATA SCIENCE & STRATEGY
+I work at the point where product questions meet data and engineering: understanding what users do, finding where they get stuck, and helping teams decide what to improve next.
 
-My name is Anmol Gupta, and I’m based in Bangalore, India. With a deep-rooted passion for data, I’ve built a career around transforming complex datasets into meaningful business insights that drive growth and operational excellence. I hold a Master of Analytics degree from the University of California, Berkeley (2022 to 2023) (completed and graduated in 2023) , and a Bachelor's in Industrial Engineering and Management from R.V. College of Engineering (2017 to 2021).
+Over approximately five years in B2B SaaS and fintech, I’ve combined product strategy, advanced analytics, and hands-on data engineering to improve product adoption, retention, and go-to-market efficiency. I build data pipelines and product and customer-health measurement frameworks, then translate complex product and AI-agent data into insights that teams can act on.
 
-My professional identity is grounded in being a data-driven Business Intelligence and Analytics expert. I specialize in building scalable ETL pipelines, designing intuitive dashboards, conducting A/B testing, and automating CRM and operational workflows. My strength lies in translating data into actionable insights that generate measurable business impact.
+At DevRev, I was a founding member of the Analytics team. I’ve partnered with Product, Engineering, Marketing, Customer Success, and leadership to connect user behavior and product performance to customer needs, product priorities, and business outcomes.
+FROM AI-AGENT TRACES TO PRODUCT INSIGHT
+DevRev · Member, Data Science & Strategy Operations · 2023–Present
+Bengaluru, India & Palo Alto, USA
 
-My Experience at DevRev (currently working here)
-Currently, I serve as a Member of Technical Staff – Grow Analytics at DevRev. Since joining DevRev in 2023, I have led several initiatives that significantly enhanced operational efficiency and data-driven decision-making across the organization.
+At DevRev, my work spans AI data platforms, agent analytics, product growth, customer health, and go-to-market strategy. A recurring challenge is making large volumes of complex product data useful: reliable enough to trust, structured enough to analyze, and clear enough to guide decisions.
 
-One of my most impactful contributions at DevRev was developing a custom lead attribution model coupled with a real-time ROI dashboard, resulting in $15,000 in quarterly savings. I also built scalable ETL pipelines that improved query performance by 40%, launched sales dashboards that saved over 30 hours per week in manual effort, and designed opportunity metrics that accelerated deal closures by 20% while boosting win rates by 10%.
+I architected governed AWS data pipelines with AWS Glue, PySpark, and Athena, processing more than one million AI-agent traces into reusable datasets covering conversations, user behavior, quality, and adoption. To make those datasets reliable and accessible, I introduced data contracts, schema controls, and PII-aware publication tiers.
 
-To further refine our marketing strategy at DevRev, I created a comprehensive website activity tracking system that improved A/B testing effectiveness and reduced user drop-offs by 10%. This work led to a patent filing. Additionally, I automated DevRev's CRM workflows, enhancing operational efficiency by 35%, and led a data hygiene project where I removed over 20,000 duplicate records and analyzed 1,500 orphan accounts to improve DevRev's CRM accuracy.
+I also engineered a scalable, multi-stage conversation analytics pipeline using embeddings, clustering, and automated labeling. For large-scale, multi-region processing on AWS, I built asynchronous GPU embedding workflows with resilient batching, checkpointing, and automated publication.
 
-Earlier Experience in Product Management at Kuliza (worked here from 2021 to 2022)
-Before transitioning to analytics, I worked as an Associate Product Manager at Kuliza from 2021 to 2022. I led the development of a pre configured loan workflow engine at Kuliza that cut configuration costs by 70% and accelerated adoption through analytics-informed product development. I also designed a scalable onboarding and training program that reduced ramp-up time by three weeks, and I implemented a closed-loop feedback system with clients that increased user satisfaction by 30% while decreasing support tickets.
+The resulting structured insights into user behavior, product adoption, use cases, and performance gaps helped Product, Engineering, and Customer Success teams identify customer needs and prioritize product improvements.
+MAKING THE FIRST PRODUCT EXPERIENCE WORK
+Adoption starts before a customer reaches value. I partnered with Marketing, Product, and Engineering to map the DevRev onboarding journey in Figma, define first-value and adoption milestones, and specify the event and user-attribute tracking needed to understand progress.
 
-My Technical Skill Set
-I’m proficient in BI tools like Looker Studio and Tableau. My programming expertise includes Python (Pandas, NumPy, SciPy, Scikit-learn, Statsmodels), SQL (across Redshift, Oracle, NoSQL), and R. I have hands-on experience in ETL, data warehousing, and modeling, along with statistical techniques such as regression, classification, clustering, and neural networks.
+That work surfaced a signup-flow bug that was creating onboarding friction. Finding it enabled the team to proactively re-nurture 200 affected users.
 
-Impact Through Innovation and Action
-Throughout my journey, I've consistently taken the initiative to solve problems beyond my immediate responsibilities. For instance, at DevRev when sales reps struggled with CRM data quality at DevRev, I built Python scripts to deduplicate 20,000+ records and applied anomaly detection to 1,500 orphan accounts. This improved CRM (DveRev's) accuracy by 25% and enhanced pipeline visibility.
+I developed reusable BigQuery and SQL models for funnel performance, cohort analysis, churn, revenue, and feature adoption. I also built lifecycle reporting that follows more than 1,200 weekly signups and more than 25 weekly activated accounts through the paid adoption funnel, giving teams visibility into conversion and customer lifecycle progression.
+MEASURING PRODUCT AND CUSTOMER HEALTH
+To help teams use a shared picture of product engagement and customer health, I established standardized measurement frameworks spanning DAU, WAU, MAU, activation, retention, churn, and stickiness.
 
-Another time at Devrev our marketing team urgently needed a dashboard to show real-time ROI across campaigns and channels. Despite a tight two-week deadline, I built an attribution model and an interactive Looker Studio dashboard within ten days. This enabled a strategic shift that led to $15K in quarterly savings.
+I translated analytical findings into recommendations for senior leadership and cross-functional teams, informing product priorities and decisions. I also developed user-journey analytics that contributed to a 10% reduction in churn and a US patent filing.
+FOLLOWING GROWTH THROUGH TO BUSINESS IMPACT
+Understanding which go-to-market activities bring in revenue matters as much as measuring growth. I implemented multi-touchpoint source attribution to assess which GTM touchpoints contributed to revenue. The analysis showed that online marketing campaigns were underperforming and bringing in no revenue.
 
-At Kuliza, where I worked as a product manager, I addressed client complaints about slow onboarding for digital loan workflows. I led the development of a modular and configurable engine, reduced hardcoded dependencies, and designed training templates. This reduced setup time from weeks to just four days and improved customer satisfaction by 30%.
+Based on those findings, I helped save $15,000 in quarterly expenses by shifting spend away from underperforming campaigns and toward in-person events. Those events boosted ongoing conversations with prospects and helped move deals toward closing sooner.
 
-One of my proudest innovations was at DevRev, where I built a user activity tracking system from scratch. By designing a robust data model and integrating cookie-based tracking, I enabled the isolation of A/B test groups and cross-page journey stitching. This significantly improved testing effectiveness and user engagement metrics for DevRev.
+Across DevRev, I also:
+- Built scalable ETL pipelines that improved query performance by 40%.
+- Launched sales dashboards that saved more than 30 hours of manual work per week.
+- Developed opportunity metrics associated with 20% faster deal closure and a 10% increase in win rates.
+- Automated CRM workflows, improving operational efficiency by 35%.
+- Led CRM data hygiene work that removed more than 20,000 duplicate records and analyzed 1,500 orphan accounts, improving CRM accuracy by 25%.
+- Built website activity tracking and cross-page journey analysis to improve A/B testing and reduce user drop-offs by 10%.
+BEFORE DEVREV: MAKING DIGITAL LENDING CONFIGURABLE
+Kuliza (Finvolv) · Associate Product Manager · 2021–2022
+Bengaluru, India
 
-When urgent pipeline insights were needed mid-quarter in DevRev by sales leadership team, I quickly identified key sales metrics, built a real-time dashboard in Looker using SQL, and initiated weekly insights sharing with leadership. This improved forecasting accuracy and reduced reporting efforts by over 30 man hours weekly.
+Before DevRev, I worked on the product delivery side of fintech. At Kuliza (Finvolv), I led delivery of a modular, configurable digital-lending workflow engine. The work reduced loan-configuration costs by 70% and shortened setup time to four days.
 
-Who I Am and Where I'm Headed
-I identify as a lifelong learner and a goal-oriented professional who thrives on optimizing processes. My core strengths lie in strategic thinking, cross-functional collaboration, and storytelling through data.
+I used analytics-informed product development to support adoption and turned client feedback into product improvements. Those improvements increased user-satisfaction scores by 30% and reduced support-ticket volume. I also developed onboarding and training approaches that reduced new-user ramp-up time by three weeks.
+THE FOUNDATIONS
+I earned a Master of Analytics from the University of California, Berkeley, graduating in 2023 after receiving a scholarship. Before that, I completed a Bachelor of Engineering in Industrial Engineering and Management at R.V. College of Engineering (2017–2021), where I was a rank holder.
+HOW I WORK
+Product and growth analytics
+Onboarding, activation, funnels, cohorts, retention, churn, segmentation, attribution, customer health, and A/B testing. Tools: Mixpanel, Figma, Power BI, Looker Studio, and Tableau.
 
-I dedicate time to upskill and my current learning goals include deepening my understanding of AWS and cloud-native analytics, mastering production-grade ETL design, and building an AI-powered tools.
+Programming and statistics
+Python, SQL, R, Pandas, NumPy, SciPy, scikit-learn, and Statsmodels. Methods include regression, classification, clustering, and statistical analysis.
 
-Through my journey, I aim to continue solving impactful problems, inventing scalable systems, and delivering measurable value through data.
+Data engineering and cloud
+AWS Glue, PySpark, Athena, BigQuery, PostgreSQL, Redshift, Oracle, ETL, data modeling, data warehousing, data governance, embeddings, and asynchronous GPU workflows.
 
+I’m based in Bengaluru, India, and work across product analytics, data science, and strategy.
+
+Contact: anmol_gupta@berkeley.edu
+LinkedIn: linkedin.com/in/anmol-gupta-ucb
+Portfolio: https://anmolucb.github.io/anmol-gupta-portfolio/
